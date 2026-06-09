@@ -1,3 +1,7 @@
+# Author
+
+Nathan S.
+
 # streaming-05-storage
 
 [![API Reference](https://img.shields.io/badge/API--Utils-datafun--streaming-purple)](https://denisecase.github.io/datafun-streaming/api/)
