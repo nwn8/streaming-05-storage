@@ -327,3 +327,1009 @@
 2026-06-09 10:06:08 | INFO | C05 | ========================
 2026-06-09 10:06:08 | INFO | C05 | Consumer executed successfully!
 2026-06-09 10:06:08 | INFO | C05 | ========================
+2026-06-11 10:32:38 | DEBUG | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 10:32:38 | DEBUG | P02 | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 10:32:38 | DEBUG | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 10:32:38 | DEBUG | P02 | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 10:32:38 | DEBUG | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 10:32:38 | DEBUG | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 10:32:38 | DEBUG | P02 | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 10:32:38 | DEBUG | P02 | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 10:32:38 | DEBUG | P02 | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 10:32:38 | DEBUG | P02 | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 10:32:38 | DEBUG | P02 | CONSUMER_TIMEOUT_SECONDS          = 10
+2026-06-11 10:32:38 | DEBUG | P02 | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 10:32:38 | DEBUG | P02 | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 10:32:38 | INFO | P02 | === RUN START ===
+2026-06-11 10:32:38 | INFO | P02 | project=P02
+2026-06-11 10:32:38 | INFO | P02 | repo_dir=streaming-05-storage
+2026-06-11 10:32:38 | INFO | P02 | python=3.14.3
+2026-06-11 10:32:38 | INFO | P02 | os=Windows 11
+2026-06-11 10:32:38 | INFO | P02 | shell=powershell
+2026-06-11 10:32:38 | INFO | P02 | cwd=.
+2026-06-11 10:32:38 | INFO | P02 | github_actions=False
+2026-06-11 10:32:38 | INFO | P02 | ========================
+2026-06-11 10:32:38 | INFO | P02 | START producer main()
+2026-06-11 10:32:38 | INFO | P02 | ========================
+2026-06-11 10:32:38 | INFO | P02 | ROOT_DIR = .
+2026-06-11 10:32:38 | INFO | P02 | DATA_DIR = data
+2026-06-11 10:32:38 | INFO | P02 | SALES_CSV = data\sales.csv
+2026-06-11 10:32:38 | INFO | P02 | ========================
+2026-06-11 10:32:38 | INFO | P02 | SECTION A. Acquire
+2026-06-11 10:32:38 | INFO | P02 | ========================
+2026-06-11 10:32:38 | INFO | P02 | Loading settings from .env...
+2026-06-11 10:32:38 | INFO | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 10:32:38 | INFO | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 10:32:38 | INFO | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 10:32:38 | INFO | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2.0
+2026-06-11 10:32:38 | INFO | P02 | KAFKA_CLEAR_TOPIC_ON_START        = True
+2026-06-11 10:32:38 | INFO | P02 | Verifying Kafka connection...
+2026-06-11 10:32:38 | INFO | P02 | Kafka port is reachable.
+2026-06-11 10:32:40 | INFO | P02 | ========================
+2026-06-11 10:32:40 | INFO | P02 | SECTION P. Produce Messages
+2026-06-11 10:32:40 | INFO | P02 | ========================
+2026-06-11 10:32:40 | INFO | P02 | Sending messages...
+2026-06-11 10:32:40 | INFO | P02 | Sending up to 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 10:32:40 | INFO | P02 | Watch each sale arrive. Press CTRL+C to stop early.
+
+2026-06-11 10:32:41 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62614.965642305135
+  timestamp: 2026-06-11T15:31:00.000Z
+}
+2026-06-11 10:32:41 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:32:41 | INFO | P02 |   MESSAGE SENT  sent=1
+2026-06-11 10:32:43 | ERROR | P02 | API error: 0
+2026-06-11 10:33:53 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62643.55510862102
+  timestamp: 2026-06-11T15:33:00.000Z
+}
+2026-06-11 10:33:53 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:33:53 | INFO | P02 |   MESSAGE SENT  sent=2
+2026-06-11 10:33:55 | ERROR | P02 | API error: 0
+2026-06-11 10:35:05 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62645.02874292061
+  timestamp: 2026-06-11T15:34:00.000Z
+}
+2026-06-11 10:35:05 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:35:05 | INFO | P02 |   MESSAGE SENT  sent=3
+2026-06-11 10:35:07 | ERROR | P02 | API error: 0
+2026-06-11 10:36:17 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62673.52548798599
+  timestamp: 2026-06-11T15:35:00.000Z
+}
+2026-06-11 10:36:17 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:36:17 | INFO | P02 |   MESSAGE SENT  sent=4
+2026-06-11 10:36:19 | ERROR | P02 | API error: 0
+2026-06-11 10:37:30 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62742.01743236799
+  timestamp: 2026-06-11T15:36:00.000Z
+}
+2026-06-11 10:37:30 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:37:30 | INFO | P02 |   MESSAGE SENT  sent=5
+2026-06-11 10:37:32 | ERROR | P02 | API error: 0
+2026-06-11 10:58:26 | DEBUG | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 10:58:26 | DEBUG | P02 | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 10:58:26 | DEBUG | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 10:58:26 | DEBUG | P02 | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 10:58:26 | DEBUG | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 10:58:26 | DEBUG | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 10:58:26 | DEBUG | P02 | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 10:58:26 | DEBUG | P02 | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 10:58:26 | DEBUG | P02 | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 10:58:26 | DEBUG | P02 | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 10:58:26 | DEBUG | P02 | CONSUMER_TIMEOUT_SECONDS          = 10
+2026-06-11 10:58:26 | DEBUG | P02 | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 10:58:26 | DEBUG | P02 | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 10:58:26 | INFO | P02 | === RUN START ===
+2026-06-11 10:58:26 | INFO | P02 | project=P02
+2026-06-11 10:58:26 | INFO | P02 | repo_dir=streaming-05-storage
+2026-06-11 10:58:26 | INFO | P02 | python=3.14.3
+2026-06-11 10:58:26 | INFO | P02 | os=Windows 11
+2026-06-11 10:58:26 | INFO | P02 | shell=powershell
+2026-06-11 10:58:26 | INFO | P02 | cwd=.
+2026-06-11 10:58:26 | INFO | P02 | github_actions=False
+2026-06-11 10:58:26 | INFO | P02 | ========================
+2026-06-11 10:58:26 | INFO | P02 | START producer main()
+2026-06-11 10:58:26 | INFO | P02 | ========================
+2026-06-11 10:58:26 | INFO | P02 | ROOT_DIR = .
+2026-06-11 10:58:26 | INFO | P02 | DATA_DIR = data
+2026-06-11 10:58:26 | INFO | P02 | SALES_CSV = data\sales.csv
+2026-06-11 10:58:26 | INFO | P02 | ========================
+2026-06-11 10:58:26 | INFO | P02 | SECTION A. Acquire
+2026-06-11 10:58:26 | INFO | P02 | ========================
+2026-06-11 10:58:26 | INFO | P02 | Loading settings from .env...
+2026-06-11 10:58:26 | INFO | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 10:58:26 | INFO | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 10:58:26 | INFO | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 10:58:26 | INFO | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2.0
+2026-06-11 10:58:26 | INFO | P02 | KAFKA_CLEAR_TOPIC_ON_START        = True
+2026-06-11 10:58:26 | INFO | P02 | Verifying Kafka connection...
+2026-06-11 10:58:26 | INFO | P02 | Kafka port is reachable.
+2026-06-11 10:58:26 | INFO | P02 | ========================
+2026-06-11 10:58:26 | INFO | P02 | SECTION P. Produce Messages
+2026-06-11 10:58:26 | INFO | P02 | ========================
+2026-06-11 10:58:26 | INFO | P02 | Sending messages...
+2026-06-11 10:58:26 | INFO | P02 | Sending up to 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 10:58:26 | INFO | P02 | Watch each price arrive. Press CTRL+C to stop early.
+
+2026-06-11 10:58:26 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62591.25095625245
+  timestamp: 2026-06-11T15:57:00.000Z
+}
+2026-06-11 10:58:26 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:58:26 | INFO | P02 |   MESSAGE SENT  sent=1
+2026-06-11 10:58:29 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62591.25095625245
+  timestamp: 2026-06-11T15:57:00.000Z
+}
+2026-06-11 10:58:29 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:58:29 | INFO | P02 |   MESSAGE SENT  sent=2
+2026-06-11 10:58:31 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62591.25095625245
+  timestamp: 2026-06-11T15:57:00.000Z
+}
+2026-06-11 10:58:31 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:58:31 | INFO | P02 |   MESSAGE SENT  sent=3
+2026-06-11 10:58:33 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62591.25095625245
+  timestamp: 2026-06-11T15:57:00.000Z
+}
+2026-06-11 10:58:33 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:58:33 | INFO | P02 |   MESSAGE SENT  sent=4
+2026-06-11 10:58:35 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62591.25095625245
+  timestamp: 2026-06-11T15:57:00.000Z
+}
+2026-06-11 10:58:35 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:58:35 | INFO | P02 |   MESSAGE SENT  sent=5
+2026-06-11 10:58:37 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62591.25095625245
+  timestamp: 2026-06-11T15:57:00.000Z
+}
+2026-06-11 10:58:37 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:58:37 | INFO | P02 |   MESSAGE SENT  sent=6
+2026-06-11 10:58:39 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62591.25095625245
+  timestamp: 2026-06-11T15:57:00.000Z
+}
+2026-06-11 10:58:39 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:58:39 | INFO | P02 |   MESSAGE SENT  sent=7
+2026-06-11 10:58:41 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62591.25095625245
+  timestamp: 2026-06-11T15:57:00.000Z
+}
+2026-06-11 10:58:41 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 10:58:41 | INFO | P02 |   MESSAGE SENT  sent=8
+2026-06-11 10:58:43 | INFO | P02 | ========================
+2026-06-11 10:58:43 | INFO | P02 | SECTION E. Exit
+2026-06-11 10:58:43 | INFO | P02 | ========================
+2026-06-11 10:58:43 | INFO | P02 | Summary:
+2026-06-11 10:58:43 | INFO | P02 | Sent 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 10:58:43 | INFO | P02 | ========================
+2026-06-11 10:58:43 | INFO | P02 | Producer executed successfully!
+2026-06-11 10:58:43 | INFO | P02 | ========================
+2026-06-11 11:22:12 | DEBUG | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 11:22:12 | DEBUG | P02 | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 11:22:12 | DEBUG | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 11:22:12 | DEBUG | P02 | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 11:22:12 | DEBUG | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 11:22:12 | DEBUG | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 11:22:12 | DEBUG | P02 | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 11:22:12 | DEBUG | P02 | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 11:22:12 | DEBUG | P02 | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 11:22:12 | DEBUG | P02 | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 11:22:12 | DEBUG | P02 | CONSUMER_TIMEOUT_SECONDS          = 10
+2026-06-11 11:22:12 | DEBUG | P02 | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 11:22:12 | DEBUG | P02 | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 11:22:12 | INFO | P02 | === RUN START ===
+2026-06-11 11:22:12 | INFO | P02 | project=P02
+2026-06-11 11:22:12 | INFO | P02 | repo_dir=streaming-05-storage
+2026-06-11 11:22:12 | INFO | P02 | python=3.14.3
+2026-06-11 11:22:12 | INFO | P02 | os=Windows 11
+2026-06-11 11:22:12 | INFO | P02 | shell=powershell
+2026-06-11 11:22:12 | INFO | P02 | cwd=.
+2026-06-11 11:22:12 | INFO | P02 | github_actions=False
+2026-06-11 11:22:12 | INFO | P02 | ========================
+2026-06-11 11:22:12 | INFO | P02 | START producer main()
+2026-06-11 11:22:12 | INFO | P02 | ========================
+2026-06-11 11:22:12 | INFO | P02 | ROOT_DIR = .
+2026-06-11 11:22:12 | INFO | P02 | DATA_DIR = data
+2026-06-11 11:22:12 | INFO | P02 | SALES_CSV = data\sales.csv
+2026-06-11 11:22:12 | INFO | P02 | ========================
+2026-06-11 11:22:12 | INFO | P02 | SECTION A. Acquire
+2026-06-11 11:22:12 | INFO | P02 | ========================
+2026-06-11 11:22:12 | INFO | P02 | Loading settings from .env...
+2026-06-11 11:22:12 | INFO | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 11:22:12 | INFO | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 11:22:12 | INFO | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 11:22:12 | INFO | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2.0
+2026-06-11 11:22:12 | INFO | P02 | KAFKA_CLEAR_TOPIC_ON_START        = True
+2026-06-11 11:22:12 | INFO | P02 | Verifying Kafka connection...
+2026-06-11 11:22:12 | INFO | P02 | Kafka port is reachable.
+2026-06-11 11:22:12 | INFO | P02 | ========================
+2026-06-11 11:22:12 | INFO | P02 | SECTION P. Produce Messages
+2026-06-11 11:22:12 | INFO | P02 | ========================
+2026-06-11 11:22:12 | INFO | P02 | Sending messages...
+2026-06-11 11:22:12 | INFO | P02 | Sending up to 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 11:22:12 | INFO | P02 | Watch each price arrive. Press CTRL+C to stop early.
+
+2026-06-11 11:22:13 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62716.59690427977
+  timestamp: 2026-06-11T16:21:00.000Z
+}
+2026-06-11 11:22:13 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:22:13 | INFO | P02 |   MESSAGE SENT  sent=1
+2026-06-11 11:22:15 | ERROR | P02 | API error: 0
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS          = 10
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 11:22:45 | DEBUG | BTC_CONSUMER | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | === RUN START ===
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | project=BTC_CONSUMER
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | repo_dir=streaming-05-storage
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | python=3.14.3
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | os=Windows 11
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | shell=powershell
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | cwd=.
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | github_actions=False
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | START consumer main()
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | ROOT_DIR = .
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | DATA_DIR = data
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | SECTION A. Acquire
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | Loading settings from .env...
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS  = localhost:9092
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | KAFKA_TOPIC              = streaming-05-storage-nate
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | KAFKA_GROUP_ID           = streaming-consumer-group-A
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS = 10.0
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | CONSUMER_MAX_MESSAGES    = 1000
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | Verifying Kafka connection...
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | Kafka port is reachable.
+2026-06-11 11:22:45 | INFO | BTC_CONSUMER | Verifying Kafka topic...
+2026-06-11 11:22:53 | INFO | BTC_CONSUMER | Topic 'streaming-05-storage-nate' exists.
+2026-06-11 11:22:53 | INFO | BTC_CONSUMER | Found 1 message(s) available.
+2026-06-11 11:22:53 | INFO | BTC_CONSUMER | Creating Kafka consumer...
+2026-06-11 11:22:53 | INFO | BTC_CONSUMER | Subscribed to topic: 'streaming-05-storage-nate' (reading from beginning)
+2026-06-11 11:22:53 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:22:53 | INFO | BTC_CONSUMER | SECTION C. Consume and Process Messages
+2026-06-11 11:22:53 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:22:53 | INFO | BTC_CONSUMER | Initializing output...
+2026-06-11 11:22:54 | INFO | BTC_CONSUMER | Database initialized: bitcoin_prices.duckdb
+2026-06-11 11:22:54 | INFO | BTC_CONSUMER | Consuming messages...
+2026-06-11 11:22:54 | INFO | BTC_CONSUMER | Waiting for up to 1000 message(s).
+2026-06-11 11:22:54 | INFO | BTC_CONSUMER | Press CTRL+C to stop early.
+
+2026-06-11 11:22:59 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 62716.59690427977, 'symbol': 'BTC', 'timestamp': '2026-06-11T16:21:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 0}
+2026-06-11 11:22:59 | WARNING | BTC_CONSUMER | Validation failed: Missing required field: price_usd; Missing required field: api_last_updated; price_usd must be numeric
+2026-06-11 11:23:00 | WARNING | BTC_CONSUMER | MESSAGE REJECTED
+2026-06-11 11:23:00 | WARNING | BTC_CONSUMER | reason=Missing required field: price_usd; Missing required field: api_last_updated; price_usd must be numeric
+2026-06-11 11:23:00 | WARNING | BTC_CONSUMER | skipped=1
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | No message received within 10.0s timeout.
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | Producer finished or paused. Stopping consumer.
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | Kafka consumer closed.
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | Saving artifacts...
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | WROTE VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | WROTE REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | WROTE OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | SECTION E. Exit
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | Summary:
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | Consumed 0 message(s) from topic 'streaming-05-storage-nate'.
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | Skipped  1 message(s).
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | Consumer executed successfully!
+2026-06-11 11:23:11 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:23:25 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62645.69433935211
+  timestamp: 2026-06-11T16:22:00.000Z
+}
+2026-06-11 11:23:25 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:23:25 | INFO | P02 |   MESSAGE SENT  sent=2
+2026-06-11 11:23:27 | ERROR | P02 | API error: 0
+2026-06-11 11:24:37 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62619.553972531634
+  timestamp: 2026-06-11T16:23:00.000Z
+}
+2026-06-11 11:24:37 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:24:37 | INFO | P02 |   MESSAGE SENT  sent=3
+2026-06-11 11:24:39 | ERROR | P02 | API error: 0
+2026-06-11 11:25:49 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62590.49135110455
+  timestamp: 2026-06-11T16:24:00.000Z
+}
+2026-06-11 11:25:49 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:25:49 | INFO | P02 |   MESSAGE SENT  sent=4
+2026-06-11 11:25:51 | ERROR | P02 | API error: 0
+2026-06-11 11:27:02 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62527.9373640645
+  timestamp: 2026-06-11T16:26:00.000Z
+}
+2026-06-11 11:27:02 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:27:02 | INFO | P02 |   MESSAGE SENT  sent=5
+2026-06-11 11:27:04 | ERROR | P02 | API error: 0
+2026-06-11 11:28:14 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62541.50362284269
+  timestamp: 2026-06-11T16:27:00.000Z
+}
+2026-06-11 11:28:14 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:28:14 | INFO | P02 |   MESSAGE SENT  sent=6
+2026-06-11 11:28:16 | ERROR | P02 | API error: 0
+2026-06-11 11:29:26 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62552.36419713078
+  timestamp: 2026-06-11T16:28:00.000Z
+}
+2026-06-11 11:29:26 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:29:26 | INFO | P02 |   MESSAGE SENT  sent=7
+2026-06-11 11:29:28 | ERROR | P02 | API error: 0
+2026-06-11 11:30:38 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62569.74848412271
+  timestamp: 2026-06-11T16:29:00.000Z
+}
+2026-06-11 11:30:38 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:30:38 | INFO | P02 |   MESSAGE SENT  sent=8
+2026-06-11 11:30:40 | ERROR | P02 | API error: 0
+2026-06-11 11:31:50 | INFO | P02 | ========================
+2026-06-11 11:31:50 | INFO | P02 | SECTION E. Exit
+2026-06-11 11:31:50 | INFO | P02 | ========================
+2026-06-11 11:31:50 | INFO | P02 | Summary:
+2026-06-11 11:31:50 | INFO | P02 | Sent 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 11:31:50 | INFO | P02 | ========================
+2026-06-11 11:31:50 | INFO | P02 | Producer executed successfully!
+2026-06-11 11:31:50 | INFO | P02 | ========================
+2026-06-11 11:44:27 | DEBUG | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 11:44:27 | DEBUG | P02 | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 11:44:27 | DEBUG | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 11:44:27 | DEBUG | P02 | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 11:44:27 | DEBUG | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 11:44:27 | DEBUG | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 11:44:27 | DEBUG | P02 | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 11:44:27 | DEBUG | P02 | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 11:44:27 | DEBUG | P02 | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 11:44:27 | DEBUG | P02 | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 11:44:27 | DEBUG | P02 | CONSUMER_TIMEOUT_SECONDS          = 10
+2026-06-11 11:44:27 | DEBUG | P02 | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 11:44:27 | DEBUG | P02 | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 11:44:27 | INFO | P02 | === RUN START ===
+2026-06-11 11:44:27 | INFO | P02 | project=P02
+2026-06-11 11:44:27 | INFO | P02 | repo_dir=streaming-05-storage
+2026-06-11 11:44:27 | INFO | P02 | python=3.14.3
+2026-06-11 11:44:27 | INFO | P02 | os=Windows 11
+2026-06-11 11:44:27 | INFO | P02 | shell=powershell
+2026-06-11 11:44:27 | INFO | P02 | cwd=.
+2026-06-11 11:44:27 | INFO | P02 | github_actions=False
+2026-06-11 11:44:27 | INFO | P02 | ========================
+2026-06-11 11:44:27 | INFO | P02 | START producer main()
+2026-06-11 11:44:27 | INFO | P02 | ========================
+2026-06-11 11:44:27 | INFO | P02 | ROOT_DIR = .
+2026-06-11 11:44:27 | INFO | P02 | DATA_DIR = data
+2026-06-11 11:44:27 | INFO | P02 | SALES_CSV = data\sales.csv
+2026-06-11 11:44:27 | INFO | P02 | ========================
+2026-06-11 11:44:27 | INFO | P02 | SECTION A. Acquire
+2026-06-11 11:44:27 | INFO | P02 | ========================
+2026-06-11 11:44:27 | INFO | P02 | Loading settings from .env...
+2026-06-11 11:44:27 | INFO | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 11:44:27 | INFO | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 11:44:27 | INFO | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 11:44:27 | INFO | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2.0
+2026-06-11 11:44:27 | INFO | P02 | KAFKA_CLEAR_TOPIC_ON_START        = True
+2026-06-11 11:44:27 | INFO | P02 | Verifying Kafka connection...
+2026-06-11 11:44:27 | INFO | P02 | Kafka port is reachable.
+2026-06-11 11:44:32 | INFO | P02 | ========================
+2026-06-11 11:44:32 | INFO | P02 | SECTION P. Produce Messages
+2026-06-11 11:44:32 | INFO | P02 | ========================
+2026-06-11 11:44:32 | INFO | P02 | Sending messages...
+2026-06-11 11:44:32 | INFO | P02 | Sending up to 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 11:44:32 | INFO | P02 | Watch each price arrive. Press CTRL+C to stop early.
+
+2026-06-11 11:44:32 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62605.43006030759
+  timestamp: 2026-06-11T16:43:00.000Z
+}
+2026-06-11 11:44:32 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:44:32 | INFO | P02 |   MESSAGE SENT  sent=1
+2026-06-11 11:44:34 | ERROR | P02 | API error: 0
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS          = 10
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 11:45:23 | DEBUG | BTC_CONSUMER | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | === RUN START ===
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | project=BTC_CONSUMER
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | repo_dir=streaming-05-storage
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | python=3.14.3
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | os=Windows 11
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | shell=powershell
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | cwd=.
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | github_actions=False
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | START consumer main()
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | ROOT_DIR = .
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | DATA_DIR = data
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | SECTION A. Acquire
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | Loading settings from .env...
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS  = localhost:9092
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | KAFKA_TOPIC              = streaming-05-storage-nate
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | KAFKA_GROUP_ID           = streaming-consumer-group-A
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS = 10.0
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | CONSUMER_MAX_MESSAGES    = 1000
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | Verifying Kafka connection...
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | Kafka port is reachable.
+2026-06-11 11:45:23 | INFO | BTC_CONSUMER | Verifying Kafka topic...
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Topic 'streaming-05-storage-nate' exists.
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Found 1 message(s) available.
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Creating Kafka consumer...
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Subscribed to topic: 'streaming-05-storage-nate' (reading from beginning)
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | SECTION C. Consume and Process Messages
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Initializing output...
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Database initialized: bitcoin_prices.duckdb
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Consuming messages...
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Waiting for up to 1000 message(s).
+2026-06-11 11:45:32 | INFO | BTC_CONSUMER | Press CTRL+C to stop early.
+
+2026-06-11 11:45:38 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 62605.43006030759, 'symbol': 'BTC', 'timestamp': '2026-06-11T16:43:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 0}
+2026-06-11 11:45:39 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 11:45:39 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 11:45:39 | INFO | BTC_CONSUMER | Kafka consumer closed.
+2026-06-11 11:45:44 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62601.12340962175
+  timestamp: 2026-06-11T16:44:00.000Z
+}
+2026-06-11 11:45:44 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:45:44 | INFO | P02 |   MESSAGE SENT  sent=2
+2026-06-11 11:45:46 | ERROR | P02 | API error: 0
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS          = 10
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 11:46:20 | DEBUG | BTC_CONSUMER | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | === RUN START ===
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | project=BTC_CONSUMER
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | repo_dir=streaming-05-storage
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | python=3.14.3
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | os=Windows 11
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | shell=powershell
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | cwd=.
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | github_actions=False
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | START consumer main()
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | ROOT_DIR = .
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | DATA_DIR = data
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | SECTION A. Acquire
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Loading settings from .env...
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS  = localhost:9092
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | KAFKA_TOPIC              = streaming-05-storage-nate
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | KAFKA_GROUP_ID           = streaming-consumer-group-A
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS = 10.0
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | CONSUMER_MAX_MESSAGES    = 1000
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Verifying Kafka connection...
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Kafka port is reachable.
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Verifying Kafka topic...
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Topic 'streaming-05-storage-nate' exists.
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Found 2 message(s) available.
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Creating Kafka consumer...
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Subscribed to topic: 'streaming-05-storage-nate' (reading from beginning)
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | SECTION C. Consume and Process Messages
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Initializing output...
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Database initialized: bitcoin_prices.duckdb
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Consuming messages...
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Waiting for up to 1000 message(s).
+2026-06-11 11:46:20 | INFO | BTC_CONSUMER | Press CTRL+C to stop early.
+
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 62605.43006030759, 'symbol': 'BTC', 'timestamp': '2026-06-11T16:43:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 0}
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER |   price_usd=62605.43006030759
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | price=$62605.43006030759
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | consumed=1
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 62601.12340962175, 'symbol': 'BTC', 'timestamp': '2026-06-11T16:44:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 1}
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER |   price_usd=62601.12340962175
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | price=$62601.12340962175
+2026-06-11 11:46:24 | INFO | BTC_CONSUMER | consumed=2
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | No message received within 10.0s timeout.
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | Producer finished or paused. Stopping consumer.
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | Kafka consumer closed.
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | Saving artifacts...
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | WROTE VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | WROTE REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | WROTE OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | SECTION E. Exit
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | Summary:
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | Consumed 2 message(s) from topic 'streaming-05-storage-nate'.
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | Skipped  0 message(s).
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | Consumer executed successfully!
+2026-06-11 11:46:34 | INFO | BTC_CONSUMER | ========================
+2026-06-11 11:46:56 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62582.60278575597
+  timestamp: 2026-06-11T16:45:00.000Z
+}
+2026-06-11 11:46:56 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:46:56 | INFO | P02 |   MESSAGE SENT  sent=3
+2026-06-11 11:46:58 | ERROR | P02 | API error: 0
+2026-06-11 11:48:08 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62563.80813730852
+  timestamp: 2026-06-11T16:47:00.000Z
+}
+2026-06-11 11:48:08 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:48:08 | INFO | P02 |   MESSAGE SENT  sent=4
+2026-06-11 11:48:10 | ERROR | P02 | API error: 0
+2026-06-11 11:49:21 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62559.39182822579
+  timestamp: 2026-06-11T16:48:00.000Z
+}
+2026-06-11 11:49:21 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:49:21 | INFO | P02 |   MESSAGE SENT  sent=5
+2026-06-11 11:49:23 | ERROR | P02 | API error: 0
+2026-06-11 11:50:33 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62600.09859589036
+  timestamp: 2026-06-11T16:49:00.000Z
+}
+2026-06-11 11:50:33 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:50:33 | INFO | P02 |   MESSAGE SENT  sent=6
+2026-06-11 11:50:35 | ERROR | P02 | API error: 0
+2026-06-11 11:51:45 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62553.68119716172
+  timestamp: 2026-06-11T16:50:00.000Z
+}
+2026-06-11 11:51:45 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:51:45 | INFO | P02 |   MESSAGE SENT  sent=7
+2026-06-11 11:51:47 | ERROR | P02 | API error: 0
+2026-06-11 11:52:57 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 62540.37604231647
+  timestamp: 2026-06-11T16:51:00.000Z
+}
+2026-06-11 11:52:57 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 11:52:57 | INFO | P02 |   MESSAGE SENT  sent=8
+2026-06-11 11:52:59 | ERROR | P02 | API error: 0
+2026-06-11 11:54:09 | INFO | P02 | ========================
+2026-06-11 11:54:09 | INFO | P02 | SECTION E. Exit
+2026-06-11 11:54:09 | INFO | P02 | ========================
+2026-06-11 11:54:09 | INFO | P02 | Summary:
+2026-06-11 11:54:09 | INFO | P02 | Sent 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 11:54:09 | INFO | P02 | ========================
+2026-06-11 11:54:09 | INFO | P02 | Producer executed successfully!
+2026-06-11 11:54:09 | INFO | P02 | ========================
+2026-06-11 13:08:14 | DEBUG | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 13:08:14 | DEBUG | P02 | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 13:08:14 | DEBUG | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 13:08:14 | DEBUG | P02 | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 13:08:14 | DEBUG | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 13:08:14 | DEBUG | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 13:08:14 | DEBUG | P02 | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 13:08:14 | DEBUG | P02 | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 13:08:14 | DEBUG | P02 | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 13:08:14 | DEBUG | P02 | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 13:08:14 | DEBUG | P02 | CONSUMER_TIMEOUT_SECONDS          = 80
+2026-06-11 13:08:14 | DEBUG | P02 | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 13:08:14 | DEBUG | P02 | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 13:08:14 | INFO | P02 | === RUN START ===
+2026-06-11 13:08:14 | INFO | P02 | project=P02
+2026-06-11 13:08:14 | INFO | P02 | repo_dir=streaming-05-storage
+2026-06-11 13:08:14 | INFO | P02 | python=3.14.3
+2026-06-11 13:08:14 | INFO | P02 | os=Windows 11
+2026-06-11 13:08:14 | INFO | P02 | shell=powershell
+2026-06-11 13:08:14 | INFO | P02 | cwd=.
+2026-06-11 13:08:14 | INFO | P02 | github_actions=False
+2026-06-11 13:08:14 | INFO | P02 | ========================
+2026-06-11 13:08:14 | INFO | P02 | START producer main()
+2026-06-11 13:08:14 | INFO | P02 | ========================
+2026-06-11 13:08:14 | INFO | P02 | ROOT_DIR = .
+2026-06-11 13:08:14 | INFO | P02 | DATA_DIR = data
+2026-06-11 13:08:14 | INFO | P02 | SALES_CSV = data\sales.csv
+2026-06-11 13:08:14 | INFO | P02 | ========================
+2026-06-11 13:08:14 | INFO | P02 | SECTION A. Acquire
+2026-06-11 13:08:14 | INFO | P02 | ========================
+2026-06-11 13:08:14 | INFO | P02 | Loading settings from .env...
+2026-06-11 13:08:14 | INFO | P02 | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 13:08:14 | INFO | P02 | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 13:08:14 | INFO | P02 | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 13:08:14 | INFO | P02 | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2.0
+2026-06-11 13:08:14 | INFO | P02 | KAFKA_CLEAR_TOPIC_ON_START        = True
+2026-06-11 13:08:14 | INFO | P02 | Verifying Kafka connection...
+2026-06-11 13:08:14 | INFO | P02 | Kafka port is reachable.
+2026-06-11 13:08:17 | INFO | P02 | ========================
+2026-06-11 13:08:17 | INFO | P02 | SECTION P. Produce Messages
+2026-06-11 13:08:17 | INFO | P02 | ========================
+2026-06-11 13:08:17 | INFO | P02 | Sending messages...
+2026-06-11 13:08:17 | INFO | P02 | Sending up to 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 13:08:17 | INFO | P02 | Watch each price arrive. Press CTRL+C to stop early.
+
+2026-06-11 13:08:17 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 63329.49072839791
+  timestamp: 2026-06-11T18:07:00.000Z
+}
+2026-06-11 13:08:17 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 13:08:17 | INFO | P02 |   MESSAGE SENT  sent=1
+2026-06-11 13:08:19 | ERROR | P02 | API error: 0
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS          = 80
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 13:08:31 | DEBUG | BTC_CONSUMER | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | === RUN START ===
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | project=BTC_CONSUMER
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | repo_dir=streaming-05-storage
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | python=3.14.3
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | os=Windows 11
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | shell=powershell
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | cwd=.
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | github_actions=False
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | START consumer main()
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | ROOT_DIR = .
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | DATA_DIR = data
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | SECTION A. Acquire
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Loading settings from .env...
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS  = localhost:9092
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | KAFKA_TOPIC              = streaming-05-storage-nate
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | KAFKA_GROUP_ID           = streaming-consumer-group-A
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS = 80.0
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | CONSUMER_MAX_MESSAGES    = 1000
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Verifying Kafka connection...
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Kafka port is reachable.
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Verifying Kafka topic...
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Topic 'streaming-05-storage-nate' exists.
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Found 1 message(s) available.
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Creating Kafka consumer...
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Subscribed to topic: 'streaming-05-storage-nate' (reading from beginning)
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | SECTION C. Consume and Process Messages
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Initializing output...
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Database initialized: bitcoin_prices.duckdb
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Consuming messages...
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Waiting for up to 1000 message(s).
+2026-06-11 13:08:31 | INFO | BTC_CONSUMER | Press CTRL+C to stop early.
+
+2026-06-11 13:08:37 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63329.49072839791, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:07:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 0}
+2026-06-11 13:08:38 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:08:38 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:08:38 | INFO | BTC_CONSUMER |   price_usd=63329.49072839791
+2026-06-11 13:08:38 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:08:38 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:08:38 | INFO | BTC_CONSUMER | price=$63329.49072839791
+2026-06-11 13:08:38 | INFO | BTC_CONSUMER | consumed=1
+2026-06-11 13:09:29 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 63330.8418308051
+  timestamp: 2026-06-11T18:08:00.000Z
+}
+2026-06-11 13:09:29 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 13:09:29 | INFO | P02 |   MESSAGE SENT  sent=2
+2026-06-11 13:09:31 | ERROR | P02 | API error: 0
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS           = localhost:9092
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | KAFKA_BROKER_ADDRESS_FAMILY       = v6
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | KAFKA_TOPIC                       = streaming-05-storage-nate
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | KAFKA_CLEAR_TOPIC_ON_START        = true
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_COUNT            = 8
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | PRODUCER_MESSAGE_INTERVAL_SECONDS = 2
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | PRODUCER_MAX_MESSAGES             = 50
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | PRODUCER_POLL_INTERVAL_SECONDS    = 15
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | KAFKA_GROUP_ID                    = streaming-consumer-group-A
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | KAFKA_AUTO_OFFSET_RESET           = earliest
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS          = 80
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | CONSUMER_MAX_MESSAGES             = 1000
+2026-06-11 13:09:45 | DEBUG | BTC_CONSUMER | YOUR_API_KEY                      = ea02ccb1405b4e639fdc25e20c81ae7c
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | === RUN START ===
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | project=BTC_CONSUMER
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | repo_dir=streaming-05-storage
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | python=3.14.3
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | os=Windows 11
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | shell=powershell
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | cwd=.
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | github_actions=False
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | START consumer main()
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | ROOT_DIR = .
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | DATA_DIR = data
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | SECTION A. Acquire
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | Loading settings from .env...
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | KAFKA_BOOTSTRAP_SERVERS  = localhost:9092
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | KAFKA_TOPIC              = streaming-05-storage-nate
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | KAFKA_GROUP_ID           = streaming-consumer-group-A
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | CONSUMER_TIMEOUT_SECONDS = 80.0
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | CONSUMER_MAX_MESSAGES    = 1000
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | Verifying Kafka connection...
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | Kafka port is reachable.
+2026-06-11 13:09:45 | INFO | BTC_CONSUMER | Verifying Kafka topic...
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Topic 'streaming-05-storage-nate' exists.
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Found 2 message(s) available.
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Creating Kafka consumer...
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Subscribed to topic: 'streaming-05-storage-nate' (reading from beginning)
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | SECTION C. Consume and Process Messages
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Initializing output...
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Database initialized: bitcoin_prices.duckdb
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Consuming messages...
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Waiting for up to 1000 message(s).
+2026-06-11 13:09:46 | INFO | BTC_CONSUMER | Press CTRL+C to stop early.
+
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63329.49072839791, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:07:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 0}
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER |   price_usd=63329.49072839791
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | price=$63329.49072839791
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | consumed=1
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63330.8418308051, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:08:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 1}
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER |   price_usd=63330.8418308051
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | price=$63330.8418308051
+2026-06-11 13:09:56 | INFO | BTC_CONSUMER | consumed=2
+2026-06-11 13:10:41 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 63308.445275308244
+  timestamp: 2026-06-11T18:09:00.000Z
+}
+2026-06-11 13:10:41 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 13:10:41 | INFO | P02 |   MESSAGE SENT  sent=3
+2026-06-11 13:10:41 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63308.445275308244, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:09:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 2}
+2026-06-11 13:10:41 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:10:41 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:10:41 | INFO | BTC_CONSUMER |   price_usd=63308.445275308244
+2026-06-11 13:10:41 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:10:41 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:10:41 | INFO | BTC_CONSUMER | price=$63308.445275308244
+2026-06-11 13:10:41 | INFO | BTC_CONSUMER | consumed=3
+2026-06-11 13:10:43 | ERROR | P02 | API error: 0
+2026-06-11 13:11:54 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 63285.34770180203
+  timestamp: 2026-06-11T18:11:00.000Z
+}
+2026-06-11 13:11:54 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 13:11:54 | INFO | P02 |   MESSAGE SENT  sent=4
+2026-06-11 13:11:54 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63285.34770180203, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:11:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 3}
+2026-06-11 13:11:54 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:11:54 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:11:54 | INFO | BTC_CONSUMER |   price_usd=63285.34770180203
+2026-06-11 13:11:54 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:11:54 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:11:54 | INFO | BTC_CONSUMER | price=$63285.34770180203
+2026-06-11 13:11:54 | INFO | BTC_CONSUMER | consumed=4
+2026-06-11 13:11:56 | ERROR | P02 | API error: 0
+2026-06-11 13:13:06 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 63285.34770180203
+  timestamp: 2026-06-11T18:11:00.000Z
+}
+2026-06-11 13:13:06 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 13:13:06 | INFO | P02 |   MESSAGE SENT  sent=5
+2026-06-11 13:13:06 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63285.34770180203, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:11:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 4}
+2026-06-11 13:13:06 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:13:06 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:13:06 | INFO | BTC_CONSUMER |   price_usd=63285.34770180203
+2026-06-11 13:13:06 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:13:06 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:13:06 | INFO | BTC_CONSUMER | price=$63285.34770180203
+2026-06-11 13:13:06 | INFO | BTC_CONSUMER | consumed=5
+2026-06-11 13:13:08 | ERROR | P02 | API error: 0
+2026-06-11 13:14:18 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 63370.59563813592
+  timestamp: 2026-06-11T18:12:00.000Z
+}
+2026-06-11 13:14:18 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 13:14:18 | INFO | P02 |   MESSAGE SENT  sent=6
+2026-06-11 13:14:18 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63370.59563813592, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:12:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 5}
+2026-06-11 13:14:18 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:14:18 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:14:18 | INFO | BTC_CONSUMER |   price_usd=63370.59563813592
+2026-06-11 13:14:18 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:14:18 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:14:18 | INFO | BTC_CONSUMER | price=$63370.59563813592
+2026-06-11 13:14:18 | INFO | BTC_CONSUMER | consumed=6
+2026-06-11 13:14:20 | ERROR | P02 | API error: 0
+2026-06-11 13:15:30 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 63371.438968781506
+  timestamp: 2026-06-11T18:14:00.000Z
+}
+2026-06-11 13:15:30 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 13:15:30 | INFO | P02 |   MESSAGE SENT  sent=7
+2026-06-11 13:15:30 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63371.438968781506, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:14:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 6}
+2026-06-11 13:15:30 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:15:30 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:15:30 | INFO | BTC_CONSUMER |   price_usd=63371.438968781506
+2026-06-11 13:15:30 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:15:30 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:15:30 | INFO | BTC_CONSUMER | price=$63371.438968781506
+2026-06-11 13:15:30 | INFO | BTC_CONSUMER | consumed=7
+2026-06-11 13:15:32 | ERROR | P02 | API error: 0
+2026-06-11 13:16:43 | INFO | P02 | {
+  symbol: BTC
+  name: Bitcoin
+  price: 63463.752924424116
+  timestamp: 2026-06-11T18:16:00.000Z
+}
+2026-06-11 13:16:43 | INFO | P02 |   Sending message with key=BTCUSD
+2026-06-11 13:16:43 | INFO | P02 |   MESSAGE SENT  sent=8
+2026-06-11 13:16:43 | INFO | BTC_CONSUMER | Raw message: {'name': 'Bitcoin', 'price': 63463.752924424116, 'symbol': 'BTC', 'timestamp': '2026-06-11T18:16:00.000Z', '_kafka_key': 'BTCUSD', '_kafka_partition': 0, '_kafka_offset': 7}
+2026-06-11 13:16:43 | INFO | BTC_CONSUMER | Wrote valid record to DuckDB
+2026-06-11 13:16:43 | INFO | BTC_CONSUMER |   symbol=BTC
+2026-06-11 13:16:43 | INFO | BTC_CONSUMER |   price_usd=63463.752924424116
+2026-06-11 13:16:43 | INFO | BTC_CONSUMER | MESSAGE ACCEPTED
+2026-06-11 13:16:43 | INFO | BTC_CONSUMER | symbol=BTC
+2026-06-11 13:16:43 | INFO | BTC_CONSUMER | price=$63463.752924424116
+2026-06-11 13:16:43 | INFO | BTC_CONSUMER | consumed=8
+2026-06-11 13:16:45 | ERROR | P02 | API error: 0
+2026-06-11 13:17:55 | INFO | P02 | ========================
+2026-06-11 13:17:55 | INFO | P02 | SECTION E. Exit
+2026-06-11 13:17:55 | INFO | P02 | ========================
+2026-06-11 13:17:55 | INFO | P02 | Summary:
+2026-06-11 13:17:55 | INFO | P02 | Sent 8 message(s) to topic 'streaming-05-storage-nate'.
+2026-06-11 13:17:55 | INFO | P02 | ========================
+2026-06-11 13:17:55 | INFO | P02 | Producer executed successfully!
+2026-06-11 13:17:55 | INFO | P02 | ========================
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | No message received within 80.0s timeout.
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | Producer finished or paused. Stopping consumer.
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | Kafka consumer closed.
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | Saving artifacts...
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | WROTE VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | WROTE REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | WROTE OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | SECTION E. Exit
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | Summary:
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | Consumed 8 message(s) from topic 'streaming-05-storage-nate'.
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | Skipped  0 message(s).
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | VALID_CSV = data\output\consumed_valid_bitcoin.csv
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | REJECTED_CSV = data\output\consumed_rejected_bitcoin.csv
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | OUTPUT_DB = data\output\bitcoin_prices.duckdb
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | ========================
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | Consumer executed successfully!
+2026-06-11 13:18:04 | INFO | BTC_CONSUMER | ========================

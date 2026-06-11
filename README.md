@@ -113,6 +113,22 @@ code .
 
 ### In VS Code Terminal 1: Start Kafka (kafka)
 
+### Create an alias in Windows
+
+type .\start-kafka.ps1  or set up an alias using powershell
+
+notepad $PROFILE
+
+and save this
+
+Set-Alias start-kafka "C:\Repos\streaming-01-foundations\start-kafka.ps1"
+
+Set-Alias start-topics "C:\Repos\streaming-01-foundations\start-topics.ps1"
+
+and now in vs code terminal run "start-kafka" and in another terminal write "start-topics"
+
+This runs the powershell command which calls start-kafka.sh which starts kafka
+
 For full instructions see
 [**start kafka**](https://denisecase.github.io/pro-analytics-02/kafka/start-kafka/).
 
@@ -204,6 +220,13 @@ uvx pre-commit run --all-files
 # run the producer
 clear
 uv run python -m streaming.kafka_producer_case
+
+#or run the bitcoin producer to get bitcoin price streaming
+uv run python -m streaming.kafka_producer_Bitcoin
+
+
+#  run the bitcoin consumer
+uv run python -m streaming.kafka_consumer_Bitcoin
 
 # do chores
 uv run ruff format .
